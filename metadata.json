@@ -1,0 +1,5 @@
+{
+  "name": "Relación Capas y Tablas ANLA",
+  "description": "Aplicación para consultar la relación entre capas geográficas y tablas, incluyendo campos obligatorios según los lineamientos de la ANLA.",
+  "requestFramePermissions": []
+}

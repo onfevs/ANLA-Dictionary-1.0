@@ -1,0 +1,1039 @@
+{
+  "capas": [
+    {
+      "id": "GEO_UNIDAD_GEOLOGICA",
+      "nombre": "Unidad Geológica",
+      "nombreTecnico": "UnidadGeologica",
+      "categoria": "GEOLOGÍA",
+      "geometria": "Polígono",
+      "descripcion": "Comprende la delimitación y clasificación de una formación geológica...",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "OPERADOR", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "PROYECTO", "tipo": "String", "tamano": 200, "obligacion": "Obligatorio" },
+        { "nombre": "EON", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "ERA", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "PERIODO", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "EPOCA", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "EDAD", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "NOMBRE", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "NOMENCLAT", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "AREA_ha", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" }
+      ],
+      "tablasRelacionadas": []
+    },
+    {
+      "id": "SUE_PUNTO_MUESTREO",
+      "nombre": "Punto de Muestreo de Suelo",
+      "nombreTecnico": "PuntoMuestreoSuelo",
+      "categoria": "SUELOS",
+      "geometria": "Punto",
+      "descripcion": "Representa los sitios o puntos de muestreo donde se realizan perfiles de suelos...",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "OPERADOR", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "PROYECTO", "tipo": "String", "tamano": 200, "obligacion": "Obligatorio" },
+        { "nombre": "ID_PER_SUE", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "NOM_PER_SU", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "COOR_ESTE", "tipo": "Double", "tamano": "15,2", "obligacion": "Obligatorio" },
+        { "nombre": "COOR_NORTE", "tipo": "Double", "tamano": "15,2", "obligacion": "Obligatorio" },
+        { "nombre": "COTA", "tipo": "Double", "tamano": "15,2", "obligacion": "Obligatorio" },
+        { "nombre": "DEPTO", "tipo": "String", "tamano": 2, "obligacion": "Obligatorio" },
+        { "nombre": "MUNICIPIO", "tipo": "String", "tamano": 5, "obligacion": "Obligatorio" },
+        { "nombre": "VEREDA", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "FECHA", "tipo": "Date", "tamano": 10, "obligacion": "Obligatorio" },
+        { "nombre": "CAR", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "SIMB_U_CAR", "tipo": "String", "tamano": 10, "obligacion": "Obligatorio" },
+        { "nombre": "PENDIENTE", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "EROSION", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "REMOC_MASA", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "DRENAJE_N", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "INUND_FREC", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "PROF_EFEC", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "FRAG_SUELO", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "PEDREG_SUP", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "AFLOR_ROCO", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "PISO_TERM", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "PROV_HUM", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "DIST_LLUVI", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "USO_ACT", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "CONTAMINA", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" }
+      ],
+      "tablasRelacionadas": ["SUE_QUIMICA_SUELO_T", "SUE_FISICA_SUELO_T"]
+    },
+    {
+      "id": "GEO_CONTACTO_GEOLOGICO",
+      "nombre": "Contacto Geológico",
+      "nombreTecnico": "ContactoGeologico",
+      "categoria": "GEOLOGÍA",
+      "geometria": "Línea",
+      "descripcion": "Corresponde a los límites de las unidades geológicas.",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "OPERADOR", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "PROYECTO", "tipo": "String", "tamano": 200, "obligacion": "Obligatorio" },
+        { "nombre": "TIPO_CONT", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "NOMENCLAT", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "LONGITUD_m", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" }
+      ],
+      "tablasRelacionadas": []
+    },
+    {
+      "id": "GEO_FALLA_LINEAMIENTO",
+      "nombre": "Falla y Lineamiento Geológico",
+      "nombreTecnico": "FallaLineamiento",
+      "categoria": "GEOLOGÍA",
+      "geometria": "Línea",
+      "descripcion": "Equivale a los trazados de las estructuras de fallas y lineamientos geológicos...",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "OPERADOR", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "PROYECTO", "tipo": "String", "tamano": 200, "obligacion": "Obligatorio" },
+        { "nombre": "T_F_LIN_M", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "NOMBRE", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "NOMENCLAT", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "LONGITUD_m", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" }
+      ],
+      "tablasRelacionadas": []
+    },
+    {
+      "id": "GEO_DATO_ESTRUCTURAL",
+      "nombre": "Dato Estructural Geológico",
+      "nombreTecnico": "DatoEstructural",
+      "categoria": "GEOLOGÍA",
+      "geometria": "Punto",
+      "descripcion": "Comprende datos estructurales geológicos puntuales.",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "OPERADOR", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "PROYECTO", "tipo": "String", "tamano": 200, "obligacion": "Obligatorio" },
+        { "nombre": "TIPO_DATO", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "RUMBO", "tipo": "String", "tamano": 4, "obligacion": "Obligatorio" },
+        { "nombre": "BUZAMIENTO", "tipo": "String", "tamano": 4, "obligacion": "Obligatorio" },
+        { "nombre": "COOR_ESTE", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "COOR_NORTE", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" }
+      ],
+      "tablasRelacionadas": []
+    },
+    {
+      "id": "GEO_PLIEGUE_LN",
+      "nombre": "Pliegue Geológico (elementos lineales)",
+      "nombreTecnico": "PliegueLineal",
+      "categoria": "GEOLOGÍA",
+      "geometria": "Línea",
+      "descripcion": "Corresponde a los trazados que definen los ejes de las estructuras lineales de pliegues...",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "OPERADOR", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "PROYECTO", "tipo": "String", "tamano": 200, "obligacion": "Obligatorio" },
+        { "nombre": "TIPO_PLEG", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "NOMBRE", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "NOMENCLAT", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "LONGITUD_m", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" }
+      ],
+      "tablasRelacionadas": []
+    },
+    {
+      "id": "GEO_PLIEGUE_PT",
+      "nombre": "Pliegue Geológico (elementos puntuales)",
+      "nombreTecnico": "PlieguePuntual",
+      "categoria": "GEOLOGÍA",
+      "geometria": "Punto",
+      "descripcion": "Corresponde al punto convergente o divergente de otras estructuras puntuales...",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "OPERADOR", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "PROYECTO", "tipo": "String", "tamano": 200, "obligacion": "Obligatorio" },
+        { "nombre": "TIPO_PLEG", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "NOMBRE", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "NOMENCLAT", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "COOR_ESTE", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "COOR_NORTE", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" }
+      ],
+      "tablasRelacionadas": []
+    },
+    {
+      "id": "GEO_MATERIAL_CONSTRUC_PT",
+      "nombre": "Aprovechamiento Materiales de Construcción (elementos puntuales)",
+      "nombreTecnico": "MaterialConstruccionPuntual",
+      "categoria": "GEOLOGÍA",
+      "geometria": "Punto",
+      "descripcion": "Corresponde a los sitios (puntos) de donde se extraen materiales de construcción...",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "OPERADOR", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "PROYECTO", "tipo": "String", "tamano": 200, "obligacion": "Obligatorio" },
+        { "nombre": "ID_PT_MATE", "tipo": "String", "tamano": 10, "obligacion": "Obligatorio" },
+        { "nombre": "T_APRO", "tipo": "SmallInteger", "tamano": 2, "obligacion": "Obligatorio" },
+        { "nombre": "COOR_ESTE", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "COOR_NORTE", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" }
+      ],
+      "tablasRelacionadas": ["GEN_MULTIMEDIA_T"]
+    },
+    {
+      "id": "GEO_MATERIAL_CONSTRUC_PG",
+      "nombre": "Aprovechamiento Materiales de Construcción (áreas)",
+      "nombreTecnico": "MaterialConstruccionArea",
+      "categoria": "GEOLOGÍA",
+      "geometria": "Polígono",
+      "descripcion": "Corresponde a los sitios (áreas) de donde se extraen materiales de construcción...",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "OPERADOR", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "PROYECTO", "tipo": "String", "tamano": 200, "obligacion": "Obligatorio" },
+        { "nombre": "ID_PG_MATE", "tipo": "String", "tamano": 10, "obligacion": "Obligatorio" },
+        { "nombre": "AREA_ha", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" }
+      ],
+      "tablasRelacionadas": ["GEN_MULTIMEDIA_T"]
+    },
+    {
+      "id": "GEO_DISCONTINUIDAD",
+      "nombre": "Discontinuidad Geológica",
+      "nombreTecnico": "DiscontinuidadGeologica",
+      "categoria": "GEOLOGÍA",
+      "geometria": "Línea",
+      "descripcion": "Caracterización de las discontinuidades superficiales.",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "OPERADOR", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "PROYECTO", "tipo": "String", "tamano": 200, "obligacion": "Obligatorio" },
+        { "nombre": "T_DIS_G", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "DIST_DIACL", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "BUZAMIENTO", "tipo": "String", "tamano": 3, "obligacion": "Obligatorio" },
+        { "nombre": "DIR_BUZ", "tipo": "String", "tamano": 2, "obligacion": "Obligatorio" },
+        { "nombre": "PERSISTENC", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "ABERTURA", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "Jv", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "FLUJO_AGUA", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "NOMBRE", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "NOMENCLAT", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "LONGITUD_m", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" }
+      ],
+      "tablasRelacionadas": []
+    },
+    {
+      "id": "GEO_UNIDAD_SUPERFICIAL",
+      "nombre": "Unidad Geológica Superficial",
+      "nombreTecnico": "UnidadGeologicaSuperficial",
+      "categoria": "GEOLOGÍA",
+      "geometria": "Polígono",
+      "descripcion": "Corresponde a las unidades de roca y suelos de depósitos o residuales...",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "OPERADOR", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "PROYECTO", "tipo": "String", "tamano": 200, "obligacion": "Obligatorio" },
+        { "nombre": "ORIGEN", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "COMP", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "CEMENT", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "T_MATERIAL", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "PROC_FORM", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "GRANULOM", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "TIPO_DEPOS", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "ESPESOR_m", "tipo": "Double", "tamano": 8, "obligacion": "Condicional" },
+        { "nombre": "TIPO_SUELO", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "NOMENCLAT", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "AREA_Ha", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" }
+      ],
+      "tablasRelacionadas": []
+    },
+    {
+      "id": "SUE_UNIDAD_SUELO",
+      "nombre": "Suelo",
+      "nombreTecnico": "Suelo",
+      "categoria": "SUELOS",
+      "geometria": "Polígono",
+      "descripcion": "Corresponde a las unidades cartográficas de suelo.",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "OPERADOR", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "PROYECTO", "tipo": "String", "tamano": 200, "obligacion": "Obligatorio" },
+        { "nombre": "N_UGM_IGAC", "tipo": "String", "tamano": 50, "obligacion": "Condicional" },
+        { "nombre": "N_UGM_SGC", "tipo": "String", "tamano": 50, "obligacion": "Condicional" },
+        { "nombre": "SIMB_U_CAR", "tipo": "String", "tamano": 10, "obligacion": "Obligatorio" },
+        { "nombre": "TIPO_UN_CA", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "PISO_TERM", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "PROV_HUM", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "AREA_ha", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" }
+      ],
+      "tablasRelacionadas": []
+    },
+    {
+      "id": "HID_CUENCA",
+      "nombre": "Cuenca Hidrográfica",
+      "nombreTecnico": "CuencaHidrografica",
+      "categoria": "HIDROLOGÍA",
+      "geometria": "Polígono",
+      "descripcion": "Corresponde a la zonificación y caracterización de cada una de las unidades...",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "OPERADOR", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "PROYECTO", "tipo": "String", "tamano": 200, "obligacion": "Obligatorio" },
+        { "nombre": "AH", "tipo": "String", "tamano": 1, "obligacion": "Obligatorio" },
+        { "nombre": "ZH", "tipo": "String", "tamano": 2, "obligacion": "Obligatorio" },
+        { "nombre": "SZH", "tipo": "String", "tamano": 4, "obligacion": "Obligatorio" },
+        { "nombre": "NOMENCLAT", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "AREA_ha", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" }
+      ],
+      "tablasRelacionadas": []
+    },
+    {
+      "id": "HID_OCUPACION_CAUCE",
+      "nombre": "Ocupación de Cauce",
+      "nombreTecnico": "OcupacionCauce",
+      "categoria": "HIDROLOGÍA",
+      "geometria": "Punto",
+      "descripcion": "Comprende los puntos de ocupación de cauce para obras civiles.",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "OPERADOR", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "PROYECTO", "tipo": "String", "tamano": 200, "obligacion": "Obligatorio" },
+        { "nombre": "ID_OCU_CAU", "tipo": "String", "tamano": 10, "obligacion": "Obligatorio" },
+        { "nombre": "ESTADO_OC", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "T_CAUDAL", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" }
+      ],
+      "tablasRelacionadas": ["GEN_MULTIMEDIA_T"]
+    },
+    {
+      "id": "HID_CAPTACION_PT",
+      "nombre": "Captación de Agua Superficial (elementos puntuales)",
+      "nombreTecnico": "CaptacionAguaSuperficialPuntual",
+      "categoria": "HIDROLOGÍA",
+      "geometria": "Punto",
+      "descripcion": "Comprende los puntos de captación de agua superficial.",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "OPERADOR", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "PROYECTO", "tipo": "String", "tamano": 200, "obligacion": "Obligatorio" },
+        { "nombre": "ID_CAPT_PT", "tipo": "String", "tamano": 10, "obligacion": "Obligatorio" },
+        { "nombre": "TIP_FU_SUP", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "T_CAUDAL", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" }
+      ],
+      "tablasRelacionadas": ["GEN_MULTIMEDIA_T"]
+    },
+    {
+      "id": "HID_CAPTACION_LN",
+      "nombre": "Captación de Agua Superficial (elementos lineales)",
+      "nombreTecnico": "CaptacionAguaSuperficialLineal",
+      "categoria": "HIDROLOGÍA",
+      "geometria": "Línea",
+      "descripcion": "Comprende los tramos o segmentos de la corriente o cuerpo de agua...",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "OPERADOR", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "PROYECTO", "tipo": "String", "tamano": 200, "obligacion": "Obligatorio" },
+        { "nombre": "ID_CAPT_LN", "tipo": "String", "tamano": 10, "obligacion": "Obligatorio" },
+        { "nombre": "TIP_FU_SUP", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "T_CAUDAL", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" }
+      ],
+      "tablasRelacionadas": ["GEN_MULTIMEDIA_T"]
+    },
+    {
+      "id": "HID_VERTIMIENTO_PT",
+      "nombre": "Vertimientos (elementos puntuales)",
+      "nombreTecnico": "VertimientosPuntual",
+      "categoria": "HIDROLOGÍA",
+      "geometria": "Punto",
+      "descripcion": "Comprende los puntos de vertimiento en fuentes de agua superficial...",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "OPERADOR", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "PROYECTO", "tipo": "String", "tamano": 200, "obligacion": "Obligatorio" },
+        { "nombre": "ID_VERT_PT", "tipo": "String", "tamano": 10, "obligacion": "Obligatorio" },
+        { "nombre": "T_CUER_REC", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "CAUDAL_VER", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" }
+      ],
+      "tablasRelacionadas": ["GEN_MULTIMEDIA_T"]
+    },
+    {
+      "id": "HID_VERTIMIENTO_LN",
+      "nombre": "Vertimientos (elementos lineales)",
+      "nombreTecnico": "VertimientosLineal",
+      "categoria": "HIDROLOGÍA",
+      "geometria": "Línea",
+      "descripcion": "Comprende los tramos o segmentos de vertimiento en corrientes...",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "OPERADOR", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "PROYECTO", "tipo": "String", "tamano": 200, "obligacion": "Obligatorio" },
+        { "nombre": "ID_VERT_LN", "tipo": "String", "tamano": 10, "obligacion": "Obligatorio" },
+        { "nombre": "T_CUER_REC", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "CAUDAL_VER", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" }
+      ],
+      "tablasRelacionadas": ["GEN_MULTIMEDIA_T"]
+    },
+    {
+      "id": "HID_USO_USUARIO",
+      "nombre": "Usos y Usuarios del Recurso Hídrico",
+      "nombreTecnico": "UsosUsuariosRecursoHidrico",
+      "categoria": "HIDROLOGÍA",
+      "geometria": "Punto",
+      "descripcion": "Comprende los puntos de identificación de usos y usuarios del recurso hídrico.",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "OPERADOR", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "PROYECTO", "tipo": "String", "tamano": 200, "obligacion": "Obligatorio" },
+        { "nombre": "ID_USOS_USUA", "tipo": "String", "tamano": 10, "obligacion": "Obligatorio" },
+        { "nombre": "TIP_FU_SUP", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "D_USO_TOT", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" }
+      ],
+      "tablasRelacionadas": []
+    },
+    {
+      "id": "HGEO_UNIDAD_HIDROGEOL",
+      "nombre": "Unidad Hidrogeológica",
+      "nombreTecnico": "UnidadHidrogeologica",
+      "categoria": "HIDROGEOLOGÍA",
+      "geometria": "Polígono",
+      "descripcion": "Relacionado con la caracterización de las aguas subterráneas...",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "OPERADOR", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "PROYECTO", "tipo": "String", "tamano": 200, "obligacion": "Obligatorio" },
+        { "nombre": "NOMBRE", "tipo": "String", "tamano": 200, "obligacion": "Obligatorio" },
+        { "nombre": "NOMENCLAT", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "POROSIDAD", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "AREA_ha", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" }
+      ],
+      "tablasRelacionadas": []
+    },
+    {
+      "id": "HGEO_PUNTO_HIDROGEOL",
+      "nombre": "Punto Hidrogeológico",
+      "nombreTecnico": "PuntoHidrogeologico",
+      "categoria": "HIDROGEOLOGÍA",
+      "geometria": "Punto",
+      "descripcion": "Comprende los puntos de agua subterránea como pozo de agua...",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "OPERADOR", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "PROYECTO", "tipo": "String", "tamano": 200, "obligacion": "Obligatorio" },
+        { "nombre": "ID_PUNTO_H", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "TIPO_PUNTO", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "COOR_ESTE", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "COOR_NORTE", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" }
+      ],
+      "tablasRelacionadas": ["HGEO_FISICOQUIMICA_T", "HGEO_PARAM_FISICOQUIM_T"]
+    },
+    {
+      "id": "GEOT_ZONIFICACION",
+      "nombre": "Zonificación Geotécnica",
+      "nombreTecnico": "ZonificacionGeotecnica",
+      "categoria": "GEOTECNIA",
+      "geometria": "Polígono",
+      "descripcion": "Corresponde a la zonificación geotécnica que incluye unidades o polígonos...",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "OPERADOR", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "PROYECTO", "tipo": "String", "tamano": 200, "obligacion": "Obligatorio" },
+        { "nombre": "NOMBRE", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "NOMENCLAT", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "T_MATER", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "AREA_ha", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" }
+      ],
+      "tablasRelacionadas": []
+    },
+    {
+      "id": "ATM_FUENTE_FIJA",
+      "nombre": "Fuentes Fijas de Emisión",
+      "nombreTecnico": "FuentesFijasEmision",
+      "categoria": "ATMÓSFERA",
+      "geometria": "Punto",
+      "descripcion": "Fuentes Fijas que generan emisiones a la atmósfera.",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "OPERADOR", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "PROYECTO", "tipo": "String", "tamano": 200, "obligacion": "Obligatorio" },
+        { "nombre": "ID_FUE_FIJ", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "TIP_EQUIPO", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "COMBUST", "tipo": "String", "tamano": 50, "obligacion": "Obligatorio" }
+      ],
+      "tablasRelacionadas": ["ATM_CONTAM_FIJA_T"]
+    },
+    {
+      "id": "ATM_FUENTE_DISPERSA",
+      "nombre": "Fuentes Dispersas de Emisión (áreas)",
+      "nombreTecnico": "FuentesDispersasEmision",
+      "categoria": "ATMÓSFERA",
+      "geometria": "Polígono",
+      "descripcion": "Fuentes Dispersas (áreas) que generan emisiones contaminantes...",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "OPERADOR", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "PROYECTO", "tipo": "String", "tamano": 200, "obligacion": "Obligatorio" },
+        { "nombre": "ID_FUE_DIS", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "AREA_ha", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" }
+      ],
+      "tablasRelacionadas": ["ATM_CONTAM_DISP_T"]
+    },
+    {
+      "id": "HID_PUNTO_MONITOREO",
+      "nombre": "Punto de Muestreo de Agua, Fuentes Superficiales",
+      "nombreTecnico": "PuntoMuestreoAguaSuper",
+      "categoria": "HIDROLOGÍA",
+      "geometria": "Punto",
+      "descripcion": "Comprende los puntos de monitoreo de calidad del agua a fuentes superficiales...",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "OPERADOR", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "PROYECTO", "tipo": "String", "tamano": 200, "obligacion": "Obligatorio" },
+        { "nombre": "ID_PUNTO_M", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "COOR_ESTE", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "COOR_NORTE", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" }
+      ],
+      "tablasRelacionadas": ["HID_FISICOQUIMICA_T", "HID_HIDROBIOLOGIA_T", "HID_SEDIMENTO_T"]
+    },
+    {
+      "id": "INV_1_POR_CIENTO_PT",
+      "nombre": "Inversión 1% (elementos puntuales)",
+      "nombreTecnico": "Inversion1Punto",
+      "categoria": "INVERSIÓN DEL 1%",
+      "geometria": "Punto",
+      "descripcion": "Corresponde a la ubicación puntual de las actividades de inversión del 1%.",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "OPERADOR", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "PROYECTO", "tipo": "String", "tamano": 200, "obligacion": "Obligatorio" },
+        { "nombre": "ID_INV_PT", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "COOR_ESTE", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "COOR_NORTE", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" }
+      ],
+      "tablasRelacionadas": ["INV_1_POR_CIENTO_T", "INV_INTERCEP_STARD_T", "INV_ADQUISICION_T", "INV_RESTAURACION_T", "INV_SANEAMIENTO_T", "INV_PRESERVACION_T", "INV_CAPACITACION_T", "INV_EDUCACION_T", "INV_CONVENIO_T", "INV_OTRA_T"]
+    },
+    {
+      "id": "INV_1_POR_CIENTO_PG",
+      "nombre": "Inversión 1% (áreas)",
+      "nombreTecnico": "Inversion1Area",
+      "categoria": "INVERSIÓN DEL 1%",
+      "geometria": "Polígono",
+      "descripcion": "Corresponde a la delimitación de las áreas de las actividades de inversión del 1%.",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "OPERADOR", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "PROYECTO", "tipo": "String", "tamano": 200, "obligacion": "Obligatorio" },
+        { "nombre": "ID_INV_PG", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "AREA_ha", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" }
+      ],
+      "tablasRelacionadas": ["INV_1_POR_CIENTO_T", "INV_INTERCEP_STARD_T", "INV_ADQUISICION_T", "INV_RESTAURACION_T", "INV_SANEAMIENTO_T", "INV_PRESERVACION_T", "INV_CAPACITACION_T", "INV_EDUCACION_T", "INV_CONVENIO_T", "INV_OTRA_T"]
+    },
+    {
+      "id": "INV_1_POR_CIENTO_LN",
+      "nombre": "Inversión 1% (elementos lineales)",
+      "nombreTecnico": "Inversion1Lineal",
+      "categoria": "INVERSIÓN DEL 1%",
+      "geometria": "Línea",
+      "descripcion": "Corresponde a la ubicación lineal de las actividades de inversión del 1%.",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "OPERADOR", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "PROYECTO", "tipo": "String", "tamano": 200, "obligacion": "Obligatorio" },
+        { "nombre": "ID_INV_LN", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "LONGITUD_m", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" }
+      ],
+      "tablasRelacionadas": ["INV_1_POR_CIENTO_T", "INV_INTERCEP_STARD_T", "INV_ADQUISICION_T", "INV_RESTAURACION_T", "INV_SANEAMIENTO_T", "INV_PRESERVACION_T", "INV_CAPACITACION_T", "INV_EDUCACION_T", "INV_CONVENIO_T", "INV_OTRA_T"]
+    },
+    {
+      "id": "PROY_INFRAESTRUCT_PT",
+      "nombre": "Infraestructura (elementos puntuales)",
+      "nombreTecnico": "InfraestructuraPuntual",
+      "categoria": "PROYECTO",
+      "geometria": "Punto",
+      "descripcion": "Corresponde a la ubicación puntual de la infraestructura asociada al proyecto.",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "OPERADOR", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "PROYECTO", "tipo": "String", "tamano": 200, "obligacion": "Obligatorio" },
+        { "nombre": "ID_INFRA_P", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "T_INFRA", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "NOM_INFRA", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "COOR_ESTE", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "COOR_NORTE", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" }
+      ],
+      "tablasRelacionadas": ["GEN_MULTIMEDIA_T"]
+    },
+    {
+      "id": "PROY_INFRAESTRUCT_PG",
+      "nombre": "Infraestructura (áreas)",
+      "nombreTecnico": "InfraestructuraArea",
+      "categoria": "PROYECTO",
+      "geometria": "Polígono",
+      "descripcion": "Corresponde a la delimitación de las áreas de infraestructura asociada al proyecto.",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "OPERADOR", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "PROYECTO", "tipo": "String", "tamano": 200, "obligacion": "Obligatorio" },
+        { "nombre": "ID_INFRA_G", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "T_INFRA", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "NOM_INFRA", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "AREA_ha", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" }
+      ],
+      "tablasRelacionadas": ["GEN_MULTIMEDIA_T"]
+    },
+    {
+      "id": "PROY_INFRAESTRUCT_LN",
+      "nombre": "Infraestructura (elementos lineales)",
+      "nombreTecnico": "InfraestructuraLineal",
+      "categoria": "PROYECTO",
+      "geometria": "Línea",
+      "descripcion": "Corresponde a la ubicación lineal de la infraestructura asociada al proyecto.",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "OPERADOR", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "PROYECTO", "tipo": "String", "tamano": 200, "obligacion": "Obligatorio" },
+        { "nombre": "ID_INFRA_L", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "T_INFRA", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "NOM_INFRA", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "LONGITUD_m", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" }
+      ],
+      "tablasRelacionadas": ["GEN_MULTIMEDIA_T"]
+    },
+    {
+      "id": "ZON_AMBIENTAL",
+      "nombre": "Zonificación Ambiental",
+      "nombreTecnico": "ZonificacionAmbiental",
+      "categoria": "ZONIFICACIÓN",
+      "geometria": "Polígono",
+      "descripcion": "Corresponde a la zonificación ambiental del área de influencia.",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "OPERADOR", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "PROYECTO", "tipo": "String", "tamano": 200, "obligacion": "Obligatorio" },
+        { "nombre": "ID_ZON_AMB", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "ZON_AMB", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "AREA_ha", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" }
+      ],
+      "tablasRelacionadas": []
+    },
+    {
+      "id": "BIO_COBERTURA_TIERRA",
+      "nombre": "Cobertura de la Tierra",
+      "nombreTecnico": "CoberturaTierra",
+      "categoria": "BIÓTICO CONTINENTAL Y COSTERO",
+      "geometria": "Polígono",
+      "descripcion": "Corresponde a la clasificación de la cobertura de la tierra según la metodología Corine Land Cover.",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "OPERADOR", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "PROYECTO", "tipo": "String", "tamano": 200, "obligacion": "Obligatorio" },
+        { "nombre": "ID_COBERT", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "COBERT", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "AREA_ha", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" }
+      ],
+      "tablasRelacionadas": []
+    },
+    {
+      "id": "ZON_MANEJO_AMBIENTAL",
+      "nombre": "Zonificación de Manejo Ambiental",
+      "nombreTecnico": "ZonificacionManejoAmbiental",
+      "categoria": "ZONIFICACIÓN",
+      "geometria": "Polígono",
+      "descripcion": "Corresponde a la zonificación de manejo ambiental del proyecto.",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "OPERADOR", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "PROYECTO", "tipo": "String", "tamano": 200, "obligacion": "Obligatorio" },
+        { "nombre": "ID_ZON_MAN", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "ZON_MAN", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "AREA_ha", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" }
+      ],
+      "tablasRelacionadas": []
+    },
+    {
+      "id": "PAI_UNIDAD_PAISAJE",
+      "nombre": "Unidad de Paisaje",
+      "nombreTecnico": "UnidadPaisaje",
+      "categoria": "PAISAJE",
+      "geometria": "Polígono",
+      "descripcion": "Corresponde a la delimitación y clasificación de las unidades de paisaje.",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "OPERADOR", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "PROYECTO", "tipo": "String", "tamano": 200, "obligacion": "Obligatorio" },
+        { "nombre": "NOM_UNIDAD", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "TIPO_UNID", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "CALIDAD_V", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "FRAGILID_V", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "OBSERV", "tipo": "String", "tamano": 255, "obligacion": "Opcional" }
+      ],
+      "tablasRelacionadas": ["PAI_VISIBILIDAD_T"]
+    },
+    {
+      "id": "SOC_UNIDAD_TERRITORIAL",
+      "nombre": "Unidad Territorial",
+      "nombreTecnico": "UnidadTerritorial",
+      "categoria": "SOCIOECONÓMICO",
+      "geometria": "Polígono",
+      "descripcion": "Corresponde a la delimitación de las unidades territoriales (Veredas, Barrios, etc.).",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "OPERADOR", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "PROYECTO", "tipo": "String", "tamano": 200, "obligacion": "Obligatorio" },
+        { "nombre": "NOM_UNIDAD", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "ID_UNIDAD", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "POBLACION", "tipo": "Double", "tamano": 8, "obligacion": "Opcional" },
+        { "nombre": "OBSERV", "tipo": "String", "tamano": 255, "obligacion": "Opcional" }
+      ],
+      "tablasRelacionadas": ["SOC_POBLACION_T"]
+    },
+    {
+      "id": "RIE_AMENAZA_GEOLOGICA",
+      "nombre": "Amenaza Geológica",
+      "nombreTecnico": "AmenazaGeologica",
+      "categoria": "RIESGOS Y AMENAZAS",
+      "geometria": "Polígono",
+      "descripcion": "Corresponde a la zonificación de amenazas por procesos geológicos.",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "OPERADOR", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "PROYECTO", "tipo": "String", "tamano": 200, "obligacion": "Obligatorio" },
+        { "nombre": "TIPO_AMEN", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "NIVEL_AMEN", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "OBSERV", "tipo": "String", "tamano": 255, "obligacion": "Opcional" }
+      ],
+      "tablasRelacionadas": []
+    },
+    {
+      "id": "SUE_USO_SUELO",
+      "nombre": "Uso del Suelo",
+      "nombreTecnico": "UsoSuelo",
+      "categoria": "SUELOS",
+      "geometria": "Polígono",
+      "descripcion": "Corresponde a la clasificación del uso del suelo en el área de influencia.",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "OPERADOR", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "PROYECTO", "tipo": "String", "tamano": 200, "obligacion": "Obligatorio" },
+        { "nombre": "ID_USO_SUE", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "USO_SUE", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "AREA_ha", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" }
+      ],
+      "tablasRelacionadas": []
+    }
+  ],
+  "tablas": [
+    {
+      "id": "SOC_POBLACION_T",
+      "nombre": "Datos de Población",
+      "nombreTecnico": "DatosPoblacionTB",
+      "categoria": "SOCIOECONÓMICO",
+      "descripcion": "Registro detallado de la población por unidad territorial.",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "ID_UNIDAD", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "NUM_HABIT", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "NUM_VIVIEN", "tipo": "Double", "tamano": 8, "obligacion": "Opcional" },
+        { "nombre": "OBSERV", "tipo": "String", "tamano": 255, "obligacion": "Opcional" }
+      ]
+    },
+    {
+      "id": "PAI_VISIBILIDAD_T",
+      "nombre": "Análisis de Visibilidad",
+      "nombreTecnico": "AnalisisVisibilidadTB",
+      "categoria": "PAISAJE",
+      "descripcion": "Registro de los puntos de observación y su visibilidad.",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "ID_PUNTO", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "DISTANCIA", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "ANGULO", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "OBSERV", "tipo": "String", "tamano": 255, "obligacion": "Opcional" }
+      ]
+    },
+    {
+      "id": "SUE_QUIMICA_SUELO_T",
+      "nombre": "Propiedades Químicas de los Suelos",
+      "nombreTecnico": "MuestreoSueloQuimicasTB",
+      "categoria": "SUELOS",
+      "descripcion": "Registro de los datos correspondientes a las propiedades químicas por horizonte...",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "ID_PER_SUE", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "HORIZONTE", "tipo": "String", "tamano": 10, "obligacion": "Obligatorio" },
+        { "nombre": "PROF_SUP", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "PROF_INF", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "PH_VALOR", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "CO", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "MO", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "N_TOTAL", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "P_DISP", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "CICE", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "CE", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "SAT_AL", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" }
+      ]
+    },
+    {
+      "id": "SUE_FISICA_SUELO_T",
+      "nombre": "Propiedades Físicas de los Suelos",
+      "nombreTecnico": "MuestreoSueloFisicasTB",
+      "categoria": "SUELOS",
+      "descripcion": "Registro de los datos correspondientes a las propiedades físicas por horizonte...",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "ID_PER_SUE", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "HORIZONTE", "tipo": "String", "tamano": 10, "obligacion": "Obligatorio" },
+        { "nombre": "PROF_SUP", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "PROF_INF", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "ARENA", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "LIMO", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "ARCILLA", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "TEXTURA", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "D_APARENTE", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "D_REAL", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "POROSIDAD", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" }
+      ]
+    },
+    {
+      "id": "HID_FISICOQUIMICA_T",
+      "nombre": "Muestreo Fisicoquímico Aguas Superficiales",
+      "nombreTecnico": "MuestreoAguaSuperFisicoquimicaTB",
+      "categoria": "HIDROLOGÍA",
+      "descripcion": "Registra datos generales de la muestra asociada al punto de monitoreo...",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "ID_PUNTO_M", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "ID_MUESTRA", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "FEC_TOM", "tipo": "Date", "tamano": 8, "obligacion": "Obligatorio" }
+      ]
+    },
+    {
+      "id": "HID_HIDROBIOLOGIA_T",
+      "nombre": "Muestreo Hidrobiológico",
+      "nombreTecnico": "MuestreoHidrobiologiaTB",
+      "categoria": "HIDROLOGÍA",
+      "descripcion": "Registra datos generales de la muestra asociada al punto de monitoreo y detalla los recursos hidrobiológicos encontrados.",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "ID_PUNTO_M", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "HIDROBIOTA", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "DENS_CANTI", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" }
+      ]
+    },
+    {
+      "id": "HID_SEDIMENTO_T",
+      "nombre": "Muestreo Caracterización de Sedimento",
+      "nombreTecnico": "MuestreoSedimentoTB",
+      "categoria": "HIDROLOGÍA",
+      "descripcion": "Registra datos generales de la muestra y los valores obtenidos en el análisis para las variables definidas en la caracterización de sedimento.",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "ID_PUNTO_M", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "GRAVAS", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "ARENAS", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" }
+      ]
+    },
+    {
+      "id": "GEN_MULTIMEDIA_T",
+      "nombre": "Registro Multimedia",
+      "nombreTecnico": "RegistroMultimediaTB",
+      "categoria": "GENERAL",
+      "descripcion": "Relaciona la ubicación y características de los registros multimedia (Fotografías y/o Videos) asociados a los elementos.",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "ID_REG_MUL", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "FEAT_CLASS", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "UBIC_ARCHI", "tipo": "String", "tamano": 255, "obligacion": "Obligatorio" }
+      ]
+    },
+    {
+      "id": "ATM_CONTAM_FIJA_T",
+      "nombre": "Contaminantes Fuentes Fijas de Emisión",
+      "nombreTecnico": "ContaminantesFuentesFijasTB",
+      "categoria": "ATMÓSFERA",
+      "descripcion": "Relaciona y detalla todos los contaminantes de cada una de las fuentes fijas de emisión.",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "ID_FUE_FIJ", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "CONTAMIN", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "CONCENTR", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" }
+      ]
+    },
+    {
+      "id": "ATM_CONTAM_DISP_T",
+      "nombre": "Contaminantes Fuentes Dispersas de Emisión",
+      "nombreTecnico": "ContaminantesFuentesDispersasTB",
+      "categoria": "ATMÓSFERA",
+      "descripcion": "Relaciona y detalla todos los contaminantes de cada una de las fuentes dispersas de emisión.",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "ID_FUE_DIS", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "CONTAMIN", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "CONCENTR", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" }
+      ]
+    },
+    {
+      "id": "INV_1_POR_CIENTO_T",
+      "nombre": "Inversión del 1% (Datos de Inversión)",
+      "nombreTecnico": "Inversion1DatosTB",
+      "categoria": "INVERSIÓN DEL 1%",
+      "descripcion": "Corresponde a la inversión de no menos del 1% señalada en las líneas de acción establecidas en el Decreto 1076 de 2015.",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "ID_INVER", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "ID_INV_PT", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "ID_INV_PG", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "ID_INV_LN", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "NO_ACTOAD", "tipo": "SmallInteger", "tamano": 2, "obligacion": "Condicional" },
+        { "nombre": "FE_ACTOAD", "tipo": "Date", "tamano": 8, "obligacion": "Condicional" },
+        { "nombre": "T_ACTO_OBL", "tipo": "Double", "tamano": 8, "obligacion": "Condicional" },
+        { "nombre": "RES_OBL", "tipo": "SmallInteger", "tamano": 2, "obligacion": "Condicional" },
+        { "nombre": "ART_OBL", "tipo": "SmallInteger", "tamano": 2, "obligacion": "Condicional" },
+        { "nombre": "FE_OBL", "tipo": "Date", "tamano": 8, "obligacion": "Condicional" },
+        { "nombre": "AREA_INV", "tipo": "Double", "tamano": 8, "obligacion": "Condicional" },
+        { "nombre": "FEC_INI_AC", "tipo": "Date", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "FEC_TER_AC", "tipo": "Date", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "B_TOT_1POR", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "B_LIQ_1POR", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "V_TOT_1POR", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "V_ACT_1POR", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "PREC_SUELO", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "OBSER_1POR", "tipo": "String", "tamano": 255, "obligacion": "Opcional" }
+      ]
+    },
+    {
+      "id": "INV_INTERCEP_STARD_T",
+      "nombre": "Interceptación STARD",
+      "nombreTecnico": "InterceptacionSTARDTB",
+      "categoria": "INVERSIÓN DEL 1%",
+      "descripcion": "Registro de interceptación de vertimientos en el marco de la inversión del 1%.",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "ID_INVER", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "ID_STARD", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "NOM_STARD", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "VALOR_STARD", "tipo": "Double", "tamano": "15,2", "obligacion": "Obligatorio" }
+      ]
+    },
+    {
+      "id": "INV_ADQUISICION_T",
+      "nombre": "Adquisición de Predios",
+      "nombreTecnico": "AdquisicionPrediosTB",
+      "categoria": "INVERSIÓN DEL 1%",
+      "descripcion": "Información sobre predios adquiridos en el marco de la inversión del 1%.",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "ID_INVER", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "NOM_PREDIO", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "AREA_ADQ", "tipo": "Double", "tamano": "15,2", "obligacion": "Obligatorio" },
+        { "nombre": "VALOR_ADQ", "tipo": "Double", "tamano": "15,2", "obligacion": "Obligatorio" }
+      ]
+    },
+    {
+      "id": "INV_RESTAURACION_T",
+      "nombre": "Acciones de Restauración",
+      "nombreTecnico": "AccionesRestauracionTB",
+      "categoria": "INVERSIÓN DEL 1%",
+      "descripcion": "Registro de acciones de restauración, rehabilitación o recuperación.",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "ID_INVER", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "TIPO_REST", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "AREA_REST", "tipo": "Double", "tamano": "15,2", "obligacion": "Obligatorio" }
+      ]
+    },
+    {
+      "id": "INV_SANEAMIENTO_T",
+      "nombre": "Saneamiento de la Propiedad",
+      "nombreTecnico": "SaneamientoPropiedadTB",
+      "categoria": "INVERSIÓN DEL 1%",
+      "descripcion": "Registro de acciones de saneamiento de la propiedad en predios de inversión.",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "ID_INVER", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "TIPO_SAN", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "VALOR_SAN", "tipo": "Double", "tamano": "15,2", "obligacion": "Obligatorio" }
+      ]
+    },
+    {
+      "id": "INV_PRESERVACION_T",
+      "nombre": "Acciones de Preservación",
+      "nombreTecnico": "AccionesPreservacionTB",
+      "categoria": "INVERSIÓN DEL 1%",
+      "descripcion": "Registro de acciones de preservación de ecosistemas.",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "ID_INVER", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "AREA_PRES", "tipo": "Double", "tamano": "15,2", "obligacion": "Obligatorio" },
+        { "nombre": "VALOR_PRES", "tipo": "Double", "tamano": "15,2", "obligacion": "Obligatorio" }
+      ]
+    },
+    {
+      "id": "INV_CAPACITACION_T",
+      "nombre": "Capacitación y Fortalecimiento",
+      "nombreTecnico": "CapacitacionFortalecimientoTB",
+      "categoria": "INVERSIÓN DEL 1%",
+      "descripcion": "Registro de acciones de capacitación y fortalecimiento institucional.",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "ID_INVER", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "TIPO_CAPA", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "VALOR_CAPA", "tipo": "Double", "tamano": "15,2", "obligacion": "Obligatorio" }
+      ]
+    },
+    {
+      "id": "INV_EDUCACION_T",
+      "nombre": "Educación Ambiental",
+      "nombreTecnico": "EducacionAmbientalTB",
+      "categoria": "INVERSIÓN DEL 1%",
+      "descripcion": "Registro de acciones de educación ambiental.",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "ID_INVER", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "TIPO_EDUC", "tipo": "Double", "tamano": 8, "obligacion": "Obligatorio" },
+        { "nombre": "VALOR_EDUC", "tipo": "Double", "tamano": "15,2", "obligacion": "Obligatorio" }
+      ]
+    },
+    {
+      "id": "INV_CONVENIO_T",
+      "nombre": "Convenios de Inversión",
+      "nombreTecnico": "ConveniosInversionTB",
+      "categoria": "INVERSIÓN DEL 1%",
+      "descripcion": "Registro de convenios suscritos para la ejecución de la inversión del 1%.",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "ID_INVER", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "NOM_CONVE", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "VALOR_CONV", "tipo": "Double", "tamano": "15,2", "obligacion": "Obligatorio" }
+      ]
+    },
+    {
+      "id": "INV_OTRA_T",
+      "nombre": "Otras Inversiones",
+      "nombreTecnico": "OtrasInversionesTB",
+      "categoria": "INVERSIÓN DEL 1%",
+      "descripcion": "Registro de otras actividades de inversión del 1% no contempladas en las categorías anteriores.",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "ID_INVER", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "DESCRIP", "tipo": "String", "tamano": 255, "obligacion": "Obligatorio" },
+        { "nombre": "VALOR", "tipo": "Double", "tamano": "15,2", "obligacion": "Obligatorio" }
+      ]
+    },
+    {
+      "id": "HGEO_FISICOQUIMICA_T",
+      "nombre": "Muestreo Fisicoquímico Aguas Subterráneas",
+      "nombreTecnico": "MuestreoAguasSubterraneasFisicoquimicaTB",
+      "categoria": "HIDROGEOLOGÍA",
+      "descripcion": "Resultados de muestreo fisicoquímico en puntos de agua subterránea.",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "ID_PUNTO", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "FECHA", "tipo": "Date", "tamano": 10, "obligacion": "Obligatorio" },
+        { "nombre": "NIVEL_EST", "tipo": "Double", "tamano": "15,2", "obligacion": "Obligatorio" },
+        { "nombre": "NIVEL_DIN", "tipo": "Double", "tamano": "15,2", "obligacion": "Opcional" }
+      ]
+    },
+    {
+      "id": "HGEO_PARAM_FISICOQUIM_T",
+      "nombre": "Parámetros Fisicoquímicos Aguas Subterráneas",
+      "nombreTecnico": "ParametrosAguasSubterraneasTB",
+      "categoria": "HIDROGEOLOGÍA",
+      "descripcion": "Detalle de parámetros analizados en aguas subterráneas.",
+      "campos": [
+        { "nombre": "EXPEDIENTE", "tipo": "String", "tamano": 20, "obligacion": "Condicional" },
+        { "nombre": "ID_PUNTO", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" },
+        { "nombre": "PARAMETRO", "tipo": "String", "tamano": 100, "obligacion": "Obligatorio" },
+        { "nombre": "VALOR", "tipo": "Double", "tamano": "15,2", "obligacion": "Obligatorio" },
+        { "nombre": "UNIDAD", "tipo": "String", "tamano": 20, "obligacion": "Obligatorio" }
+      ]
+    }
+  ]
+}
